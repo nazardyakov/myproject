@@ -1,0 +1,10 @@
+.top {
+  display: flex;
+  justify-content: space-between; /* левый и правый край */
+  align-items: center;
+}
+
+.title {
+  text-align: center;
+  margin-top: 20px;
+}
